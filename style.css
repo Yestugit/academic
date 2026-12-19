@@ -1,0 +1,102 @@
+:root {
+  --ink: #172f36;
+  --accent: #126962;
+  background: #fafaf7;
+  color: var(--ink);
+  font: 100%/1.65 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: clamp(4rem, 19vh, 13rem) 6vw 4rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 2.75rem;
+  border-bottom: 1px solid #ccd6d2;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1, h2 {
+  font: 400 1.8rem/1.15 Georgia, 'Times New Roman', serif;
+  letter-spacing: -.025em;
+}
+
+h1 {
+  font-size: clamp(3rem, 8vw, 4.75rem);
+  letter-spacing: -.045em;
+}
+
+.affiliation {
+  margin-top: .4rem;
+  color: #475b61;
+  font-size: 1.25rem;
+}
+
+address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.65rem;
+  margin-top: 1.5rem;
+  font-style: normal;
+}
+
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--accent);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a:hover, a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+a svg {
+  width: 1.1em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.network {
+  width: 30%;
+  color: #39857c;
+}
+
+section {
+  padding-top: 2.25rem;
+}
+
+section p {
+  margin-top: .85rem;
+  font-size: 1.125rem;
+  color: #35494f;
+  text-wrap: pretty;
+}
+
+@media (max-width: 40rem) {
+  main { padding-top: 12vh; }
+  header { padding-bottom: 2rem; }
+  .network { display: none; }
+  address { flex-direction: column; align-items: flex-start; }
+  section { padding-top: 1.75rem; }
+}
